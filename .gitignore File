@@ -1,0 +1,15 @@
+# Python Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# SQLite DB
+database.db
+
+# Flask instance folder (contains secret key)
+instance/
+
+# macOS files
+.DS_Store
